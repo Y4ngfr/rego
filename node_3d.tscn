@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://3jwclwihr456"]
+
+[ext_resource type="ArrayMesh" uid="uid://d1wsfgqo4ydm7" path="res://terreno.obj" id="1_noarx"]
+[ext_resource type="ArrayMesh" uid="uid://bi7ban4jituof" path="res://Mago.obj" id="2_a0tk4"]
+
+[node name="Node3D" type="Node3D" unique_id=892612610]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1154548898]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 3.5169225, 6.466942, 0)
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=4277620]
+transform = Transform3D(0.75746244, -0.36342087, 0.5423799, 0, 0.83075136, 0.5566437, -0.65287876, -0.4216367, 0.6292629, 2.340902, 0.6148894, 0.968518)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=704279623]
+mesh = ExtResource("1_noarx")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=884649265]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 1.7660645, 0, 0)
+mesh = ExtResource("2_a0tk4")
